@@ -33,3 +33,11 @@
 \contentsline {subsubsection}{二、私有财产与异化劳动之间是否存在循环论证？}{42}{subsubsection*.33}%
 \contentsline {subsubsection}{三、《1844年经济学哲学手稿》（异化劳动和私有财产）的主要复习要点}{44}{subsubsection*.34}%
 \contentsline {subsection}{本期小结}{46}{subsection*.37}%
+\contentsline {section}{第六期：《哲学的贫困》（政治经济学的形而上学）（1）}{47}{section*.38}%
+\contentsline {subsection}{读书会记录}{47}{subsection*.39}%
+\contentsline {subsubsection}{一、《哲学的贫困》的写作背景及主要内容}{47}{subsubsection*.40}%
+\contentsline {subsubsection}{二、英国政治经济学家与蒲鲁东研究方法的区别}{48}{subsubsection*.41}%
+\contentsline {subsubsection}{三、关于黑格尔辩证法的讨论}{50}{subsubsection*.42}%
+\contentsline {subsubsection}{四、蒲鲁东对黑格尔辩证法的理解及其局限性}{51}{subsubsection*.43}%
+\contentsline {subsubsection}{五、马克思对经济范畴的唯物主义理解}{52}{subsubsection*.44}%
+\contentsline {subsection}{本期小结}{53}{subsection*.45}%
