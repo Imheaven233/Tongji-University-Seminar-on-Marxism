@@ -41,3 +41,10 @@
 \contentsline {subsubsection}{四、蒲鲁东对黑格尔辩证法的理解及其局限性}{51}{subsubsection*.43}%
 \contentsline {subsubsection}{五、马克思对经济范畴的唯物主义理解}{52}{subsubsection*.44}%
 \contentsline {subsection}{本期小结}{53}{subsection*.45}%
+\contentsline {section}{第七期：《哲学的贫困》（政治经济学的形而上学）（2）}{55}{section*.46}%
+\contentsline {subsection}{读书会记录}{55}{subsection*.47}%
+\contentsline {subsubsection}{一、蒲鲁东对辩证法的机械化理解}{55}{subsubsection*.48}%
+\contentsline {subsubsection}{二、马克思对蒲鲁东唯心主义历史目的论的批判}{56}{subsubsection*.49}%
+\contentsline {subsubsection}{三、社会生产关系的历史性及其内在矛盾}{57}{subsubsection*.50}%
+\contentsline {subsubsection}{四、社会主义从空想到科学的理论基础}{58}{subsubsection*.51}%
+\contentsline {subsection}{本期小结}{60}{subsection*.52}%
