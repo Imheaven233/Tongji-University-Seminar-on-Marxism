@@ -1,4 +1,4 @@
 # Tongji-University-Seminar-on-Marxism
 同济大学马克思主义经典著作读书会记录
 
-更新至第六期（12.6）
+更新至第七期（12.13）
